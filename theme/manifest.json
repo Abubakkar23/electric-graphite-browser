@@ -1,0 +1,93 @@
+{
+  "manifest_version": 3,
+  "name": "Electric Graphite",
+  "version": "1.2",
+  "description": "Charcoal browser theme with electric-blue accents.",
+  "theme": {
+    "colors": {
+      "frame": [
+        15,
+        17,
+        20
+      ],
+      "frame_inactive": [
+        15,
+        17,
+        20
+      ],
+      "frame_incognito": [
+        11,
+        12,
+        15
+      ],
+      "frame_incognito_inactive": [
+        11,
+        12,
+        15
+      ],
+      "toolbar": [
+        30,
+        35,
+        41
+      ],
+      "tab_text": [
+        232,
+        236,
+        241
+      ],
+      "tab_background_text": [
+        142,
+        152,
+        166
+      ],
+      "bookmark_text": [
+        207,
+        214,
+        224
+      ],
+      "toolbar_text": [
+        232,
+        236,
+        241
+      ],
+      "toolbar_button_icon": [
+        207,
+        214,
+        224
+      ],
+      "omnibox_background": [
+        15,
+        17,
+        20
+      ],
+      "omnibox_text": [
+        232,
+        236,
+        241
+      ],
+      "ntp_background": [
+        15,
+        17,
+        20
+      ],
+      "ntp_text": [
+        232,
+        236,
+        241
+      ],
+      "ntp_link": [
+        106,
+        163,
+        255
+      ]
+    },
+    "images": {
+      "theme_toolbar": "toolbar.png"
+    }
+  },
+  "icons": {
+    "16": "icon16.png",
+    "48": "icon48.png",
+    "128": "icon128.png"
+  }
+}

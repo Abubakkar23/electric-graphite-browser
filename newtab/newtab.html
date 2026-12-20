@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>New tab</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="icon48.png">
+<link rel="stylesheet" href="newtab.css">
+</head>
+<body data-layout="classic">
+<main>
+  <div id="bar" aria-hidden="true"><i></i><i></i><i></i><span>graphite: ~</span></div>
+  <p id="date"></p>
+  <h1 id="clock"><span id="hours"></span><i>:</i><span id="minutes"></span></h1>
+  <p id="greeting"></p>
+  <form id="search" action="https://www.google.com/search" method="get" role="search">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.8-3.8"/></svg>
+    <input name="q" type="search" placeholder="Search the web" autocomplete="off" aria-label="Search the web" required>
+    <kbd>/</kbd>
+  </form>
+  <nav id="links" aria-label="Shortcuts"></nav>
+</main>
+<footer>
+  <div id="layouts" role="group" aria-label="Layout">
+    <button type="button" data-set="classic">Classic</button>
+    <button type="button" data-set="terminal">Terminal</button>
+    <button type="button" data-set="orbit">Orbit</button>
+    <button type="button" data-set="dock">Dock</button>
+  </div>
+  <button id="edit" type="button">Edit</button>
+</footer>
+<dialog id="editor">
+  <form method="dialog">
+    <label for="name">Your name (for the greeting)</label>
+    <input id="name" autocomplete="off">
+    <label for="list">Shortcuts, one per line: Name, address</label>
+    <textarea id="list" rows="12" spellcheck="false"></textarea>
+    <div>
+      <button value="cancel">Cancel</button>
+      <button value="save" class="primary">Save</button>
+    </div>
+  </form>
+</dialog>
+<script src="newtab.js"></script>
+</body>
+</html>

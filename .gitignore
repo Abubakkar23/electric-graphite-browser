@@ -1,0 +1,16 @@
+# written by the browser
+Cached Theme.pak
+# only the icons for the default shortcuts are published
+newtab/icons/*
+!newtab/icons/google.com.png
+!newtab/icons/youtube.com.png
+!newtab/icons/mail.google.com.png
+!newtab/icons/web.whatsapp.com.png
+!newtab/icons/facebook.com.png
+!newtab/icons/instagram.com.png
+!newtab/icons/x.com.png
+!newtab/icons/linkedin.com.png
+!newtab/icons/amazon.in.png
+!newtab/icons/flipkart.com.png
+!newtab/icons/wikipedia.org.png
+!newtab/icons/drive.google.com.png
